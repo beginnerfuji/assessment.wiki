@@ -14,4 +14,4 @@
 ```
 
 ## 診断結果
-https://github.com/beginnerfuji/assessment/wiki/Results
+[こちら](Results)
